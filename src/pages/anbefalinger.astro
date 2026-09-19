@@ -1,4 +1,6 @@
 ---
+import Analytics from "@vercel/analytics/astro";
+
 const familyRecommendations = [
 	{
 		text: `Vi tog kontakt til Maria, fordi vi var ulykkelige over de mange konflikter, vi pludselig havde med vores treårige dreng i kølvandet på start i børnehave og særligt fødslen af lillesøster. Det har vi aldrig fortrudt! Vi oplevede fra første session med Maria at få mere forståelse for vores søn og konkrete redskaber til, hvordan vi kunne håndtere konflikterne - og familielivet i det hele taget. Maria har en meget holistisk og empatisk tilgang til både børn og forældre, så det er trygge og hyggelige møder, hvor man ikke kun bliver klogere på sit barn, men også sig selv.`,
@@ -55,6 +57,7 @@ const institutionRecommendations = [
 		/>
 		<meta name="generator" content={Astro.generator} />
 		<title>Anbefalinger | Maria Baad</title>
+		<Analytics mode="production" />
 	</head>
 	<body>
 		<a class="skip-link" href="#indhold">Spring til indhold</a>
